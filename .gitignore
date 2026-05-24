@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+*.gradle.kts.bak
+
+# Android
+local.properties
+*.keystore
+*.jks
+
+# Editor
+editor/node_modules/
+editor/dist/
+
+# Watch app vendored bundle (rebuild with: cd editor && npm run build)
+watchapp/src/main/assets/editor/
+
+# Fixtures build output
+fixtures/helloworld/build/
+fixtures/helloworld/binary/
+# Keep binary/ golden files once first generated:
+# !fixtures/helloworld/binary/AndroidManifest.xml
+# !fixtures/helloworld/binary/resources.arsc
+
+# IDE
+.idea/
+*.iml
