@@ -4,14 +4,6 @@
         <PartImage x="0" y="0" width="450" height="450">
             <Image resource="dial" />
         </PartImage>
-        <PartText x="125" y="200" width="200" height="50"
-            pivotX="0.5" pivotY="0.5"
-            alpha="255">
-            <Text align="CENTER" ellipsis="true">
-                <Font family="SYNC_TO_DEVICE" size="36" color="#FFFFFFFF">
-                    <Template>%s<Parameter expression="[CLOCK_HOUR_0_11]" />:<Parameter expression="[CLOCK_MINUTE]" /></Template>
-                </Font>
-            </Text>
-        </PartText>
+
     </Scene>
 </WatchFace>

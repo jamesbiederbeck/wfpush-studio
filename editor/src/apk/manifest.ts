@@ -4,15 +4,15 @@ export interface WffManifestParams {
   versionCode: number;
   versionName: string;
   wffVersion?: number; // default 2
-  minSdk?: number;     // default 28
-  targetSdk?: number;  // default 33
+  minSdk?: number;     // default 33 (Watch Face Push API requirement)
+  targetSdk?: number;  // default 35
 }
 
 /** Returns a plain XML AndroidManifest.xml string for a WFF resource-only APK. */
 export function buildManifestXml(p: WffManifestParams): string {
   const wffVer = p.wffVersion ?? 2;
-  const minSdk = p.minSdk ?? 28;
-  const targetSdk = p.targetSdk ?? 33;
+  const minSdk = p.minSdk ?? 33;
+  const targetSdk = p.targetSdk ?? 35;
 
   return `<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"

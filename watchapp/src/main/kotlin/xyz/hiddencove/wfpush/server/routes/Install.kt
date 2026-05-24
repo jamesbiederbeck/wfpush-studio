@@ -94,10 +94,10 @@ fun Route.installRoute(context: Context, auth: Auth) {
 
             Log.i(TAG, "Install succeeded for slug=$s")
             call.respond(InstallResponse(status = "ok"))
-        } catch (e: Exception) {
-            Log.e(TAG, "Exception during install", e)
+        } catch (t: Throwable) {
+            Log.e(TAG, "Throwable during install", t)
             cache.delete(s)
-            call.respond(HttpStatusCode.InternalServerError, InstallResponse(status = "error", error = e.message))
+            call.respond(HttpStatusCode.InternalServerError, InstallResponse(status = "error", error = t.toString()))
         }
     }
 }

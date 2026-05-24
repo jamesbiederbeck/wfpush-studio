@@ -49,8 +49,8 @@ $(LINKED_APK): $(COMPILED_DIR) $(SRC)/AndroidManifest.xml $(KEYSTORE)
 	  -o $(LINKED_APK) \
 	  -I $(ANDROID_JAR) \
 	  --manifest $(SRC)/AndroidManifest.xml \
-	  --min-sdk-version 28 \
-	  --target-sdk-version 33 \
+	  --min-sdk-version 33 \
+	  --target-sdk-version 35 \
 	  --version-code 1 \
 	  --version-name "0.1.0" \
 	  $(COMPILED_DIR)/*.flat \

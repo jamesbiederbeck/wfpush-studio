@@ -13,8 +13,9 @@ watchapp/src/main/assets/editor/bundle.js: editor/node_modules/.package-lock.jso
 	cd editor && npm run build
 
 KT_SRC := $(shell find watchapp/src -name "*.kt")
+GRADLE_CONFIG := $(shell find . -name "*.kts" -o -name "*.toml" -o -name "gradle.properties" | grep -v /build/ | grep -v /.gradle/)
 
-$(APK): watchapp/src/main/assets/editor/bundle.js $(KT_SRC)
+$(APK): watchapp/src/main/assets/editor/bundle.js $(KT_SRC) $(GRADLE_CONFIG)
 	./gradlew assembleDebug
 
 install: $(APK)
